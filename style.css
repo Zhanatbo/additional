@@ -3,8 +3,9 @@ p {
    font-size: 16px;
 }
 .bold {
-   font-weight: bold;
-}
+    color: yellow;
+    font-weight: bold;
+   }
 #header {
    color: red;
    text-align: left;
