@@ -1,0 +1,22 @@
+
+ .box1 {
+      /* HEX */
+background-color: #3498db; /* Синий цвет */
+width: 100px;
+height: 100px;
+
+}
+
+.box2 {
+   /* RGB */
+background-color: rgb(52, 152, 219); /* Синий цвет */
+width: 10cm;
+height: 5cm;
+}
+
+.box3 {
+   /* RGBA */
+background-color: rgba(52, 152, 219, 0.7); /* Semi-transparent blue color */
+width: 50%; /* Половина ширины родительского элемента */
+
+}
