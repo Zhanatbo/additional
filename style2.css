@@ -1,6 +1,6 @@
 
 .box {
-background-color:rgb(52, 152, 219); /* Синий цвет */
+background-color:rgb(255, 152, 219); /* Синий цвет */
 width: 700px;/*`px` для задания точных размеров элементов.*/
 height:300px;/*`px` для задания точных размеров элементов.*/
 
@@ -29,7 +29,7 @@ height:10cm;
 }
 .box3 {
    /* RGBA */
-background-color: rgba(52, 152, 219, 0.7); /* Semi-transparent blue color */
+background-color: rgba(52, 255, 219, 0.7); /* Semi-transparent blue color */
 color: rgba(255,255,25,0.5);
 width: 20cm;
 height:10cm;
