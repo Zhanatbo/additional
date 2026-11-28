@@ -1,22 +1,33 @@
 
- .box1 {
-      /* HEX */
-background-color: #3498db; /* Синий цвет */
-width: 100px;
-height: 100px;
+.box {
+background-color:rgb(52, 152, 219); /* Синий цвет */
+width: 200px;/*`px` для задания точных размеров элементов.*/
+height: 200px;/*`px` для задания точных размеров элементов.*/
 
 }
+.text-em {
+    font-size: 2em; 
+}
 
+.text-rem {
+    font-size: 1.5rem;    
+}
+
+.box1 {
+background-color:  #3498db; /* Синий цвет */
+color: #FF5733;
+width: 50%;/*`%` для задания ширины контейнера относительно их родителя.*/
+height: 25%; /*`%` для задания высоты контейнера относительно их родителя.*/
+}
 .box2 {
    /* RGB */
-background-color: rgb(52, 152, 219); /* Синий цвет */
-width: 10cm;
-height: 5cm;
+background-color: rgb(52, 152, 219, 0.7); /* Semi-transparent blue color */
+color: rgb(255,255,255);
+width: 50%; /* Половина ширины родительского элемента */
 }
-
 .box3 {
    /* RGBA */
 background-color: rgba(52, 152, 219, 0.7); /* Semi-transparent blue color */
+color: rgba(255,255,25,0.5)
 width: 50%; /* Половина ширины родительского элемента */
-
 }
