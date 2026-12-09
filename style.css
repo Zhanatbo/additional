@@ -3,14 +3,30 @@ p {
    font-size: 16px;
 }
 .bold {
-    color: yellow;
+    color: green;
     font-weight: bold;
    }
 #header {
    color: red;
    text-align: left;
+   font-size: 32px;
 }
 h2 {
-   color: green;
+   color: yellow;
    font-size: 18px;
 }
+p {
+    font-style: italic;
+}
+   .inline-to-block {
+     display: block;
+     background-color: lightcoral;
+     margin: 10px 0;
+     padding: 10px;
+   }
+   .block-to-inline {
+     display: inline;
+     background-color: lightblue;
+     margin: 0 5px;
+     padding: 5px;
+   }
