@@ -14,7 +14,7 @@ p {
    background-color: lightgreen;
    margin: 10px 9;
    padding: 10px;
-   letter-spacing: 2px;
+   letter-spacing: 1px;
    text-indent: 30px;
 }
 h2 {
@@ -28,7 +28,7 @@ h2 {
    padding: 10px;
 }
 .block-to-inline {
-   display: inline-block;;
+   display: inline-block;
    background-color: lightblue;
    margin: 0 5px;
    padding: 5px;
